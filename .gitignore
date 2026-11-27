@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+resumes/
+hiring_decisions.jsonl
+credentials.json
+token.json

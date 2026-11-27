@@ -1,0 +1,5 @@
+python-dotenv
+pdfplumber
+pypdf
+openai
+google-genai
